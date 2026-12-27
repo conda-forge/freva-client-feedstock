@@ -1,5 +1,5 @@
 {% set name = "freva-client" %}
-{% set version = "2611.0.0" %}
+{% set version = "2612.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/freva_client-{{ version }}.tar.gz
-  sha256: 7ccd18e1e846105f385e724e2db8be3b6042045a98524191e206f27f281d67b0
+  sha256: eb7ad3a915b4f7c2e28a963c985bff57da2b95d06693111df6fd27c82f6ac59e
 
 build:
   entry_points:
